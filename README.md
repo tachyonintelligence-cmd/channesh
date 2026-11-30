@@ -1,2 +1,5 @@
-# channesh
-Digital visiting card — Channesh [cb:c3c34f16-1809-4966-9fbc-7e1c7578d802]
+# Channesh — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/channesh/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
